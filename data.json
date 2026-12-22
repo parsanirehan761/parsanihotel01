@@ -1,0 +1,177 @@
+{
+  "tables": [
+    {
+      "id": "0ed92ff04c9f85fe",
+      "number": 1,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "68094ce06078ec12",
+      "number": 2,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "26c4fded7e1f4347",
+      "number": 3,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "b5ca1199c722261b",
+      "number": 4,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "f4591925da1057c6",
+      "number": 5,
+      "capacity": 8,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "83011d1810fb6060",
+      "number": 6,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "1e8d5a8d17c9fd2f",
+      "number": 7,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "ec86e7bc532d258e",
+      "number": 8,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "93cd096392e34fcd",
+      "number": 9,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "e4bcfcac03cf88ab",
+      "number": 10,
+      "capacity": 8,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "9cb0443584a0a6eb",
+      "number": 11,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "b9057ba752aee885",
+      "number": 12,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "70aaef4eb3211b00",
+      "number": 13,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "9817f24fe77ccd4e",
+      "number": 14,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "d6faed8aea04dad6",
+      "number": 15,
+      "capacity": 8,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    },
+    {
+      "id": "b2984a791a8a83ec",
+      "number": 16,
+      "capacity": 4,
+      "status": "Available",
+      "staff": "Unassigned",
+      "customers": 0
+    }
+  ],
+  "orders": [],
+  "reservations": [
+    {
+      "id": "RS-MXYDDBFU",
+      "date": "2026-12-24",
+      "time": "8:30 PM",
+      "guests": "6",
+      "area": "Private Dining",
+      "name": "rpp",
+      "phone": "6354200378",
+      "email": "rppcups@gmail.com",
+      "requests": "evary item full loaded in  evary taste",
+      "status": "Pending",
+      "createdAt": "2026-12-22T07:15:33.546Z"
+    }
+  ],
+  "inventory": [
+    {
+      "name": "Basmati Rice",
+      "quantity": 18,
+      "unit": "kg",
+      "purchasePrice": 180,
+      "supplier": "Danta Grains",
+      "minimum": 5,
+      "expiry": "2027-03-01"
+    },
+    {
+      "name": "Paneer",
+      "quantity": 4,
+      "unit": "kg",
+      "purchasePrice": 320,
+      "supplier": "Fresh Dairy",
+      "minimum": 6,
+      "expiry": "2026-12-30"
+    },
+    {
+      "name": "Fresh Cream",
+      "quantity": 3,
+      "unit": "litre",
+      "purchasePrice": 210,
+      "supplier": "Fresh Dairy",
+      "minimum": 5,
+      "expiry": "2026-12-28"
+    }
+  ]
+}
